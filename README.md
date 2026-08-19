@@ -39,15 +39,15 @@ The following KPIs were analyzed:
 
 ### Overall Results
 
-| KPI | Result |
-|---|---:|
-| Total Deliveries | 25,000 |
-| On-Time Delivery Rate | 73.32% |
-| Delivery Delay Rate | 26.68% |
-| Average Delivery Time | 6.25 Hours |
-| Average Delivery Cost | ₹864.94 |
-| Average Cost per KM | ₹7.04 |
-| Average Delivery Rating | 3.67 / 5 |
+| KPI                     |     Result |
+| ----------------------- | ---------: |
+| Total Deliveries        |     25,000 |
+| On-Time Delivery Rate   |     73.32% |
+| Delivery Delay Rate     |     26.68% |
+| Average Delivery Time   | 6.25 Hours |
+| Average Delivery Cost   |    ₹864.94 |
+| Average Cost per KM     |      ₹7.04 |
+| Average Delivery Rating |   3.67 / 5 |
 
 ---
 
@@ -100,11 +100,11 @@ A **Random Forest Regression** model was developed to predict delivery time.
 
 #### Model Performance
 
-| Metric | Result |
-|---|---:|
-| Mean Absolute Error | 1.36 Hours |
+| Metric                  |     Result |
+| ----------------------- | ---------: |
+| Mean Absolute Error     | 1.36 Hours |
 | Root Mean Squared Error | 1.72 Hours |
-| R² Score | 0.70 |
+| R² Score                |       0.70 |
 
 The model explains approximately **70% of the variation in delivery time**.
 
@@ -119,11 +119,11 @@ K-Means clustering was applied using:
 
 Three delivery segments were identified:
 
-| Cluster | Description |
-|---|---|
+| Cluster   | Description                 |
+| --------- | --------------------------- |
 | Cluster 0 | Heavy Package / Short Route |
-| Cluster 1 | Light Package / Low Cost |
-| Cluster 2 | Long Distance / High Cost |
+| Cluster 1 | Light Package / Low Cost    |
+| Cluster 2 | Long Distance / High Cost   |
 
 The **Long Distance / High Cost** cluster contained the largest number of deliveries and represents an important area for route optimization and resource allocation.
 
@@ -178,3 +178,4 @@ Strategic-Logistics-Planning-Data-Analysis/
 │
 └── notebooks/
     └── logistics_analysis.ipynb
+```
